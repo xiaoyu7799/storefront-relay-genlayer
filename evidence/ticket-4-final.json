@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-11-30T15:42:21.329Z",
+  "chainId": 61999,
+  "contract": "0x237482a3c7BF822fefaF8DA37721533018704F97",
+  "sourceSha256": "36b2e76745e0032b59f926c1dc1e7987c2d09f7868529064316e85404d6ff986",
+  "sourceBytesMatch": true,
+  "transactionHashVariant": "latest-final",
+  "ticketId": 4,
+  "transactions": [
+    {
+      "method": "open_ticket",
+      "args": [
+        "Storefront US and GB acceptance",
+        "0x3D8908338f3396506858C9Cdd998cb4f48Dc7F77",
+        284882215,
+        "588.1",
+        "us,gb"
+      ],
+      "hash": "0x87132c1cb924c5aaef42c68659c1ecb22fbbe96adb05c3cc59a5e72f7245d331",
+      "sender": "0xE8107016BEBc852D5E0367aa8c7B4ECF62C58b0A",
+      "createdAt": "2026-11-30T15:20:32.226170+00:00",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "method": "verify",
+      "args": [
+        4
+      ],
+      "hash": "0xcc52dda47255914777d4fc721d4d033beda96e497d9ef6092d67036430aff529",
+      "sender": "0x3D8908338f3396506858C9Cdd998cb4f48Dc7F77",
+      "createdAt": "2026-11-30T15:21:49.904298+00:00",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      }
+    },
+    {
+      "method": "release",
+      "args": [
+        4
+      ],
+      "hash": "0x347a4263522ba2af555a45c9ad433ba2a714842612aca0e78368b69c1972c6c7",
+      "sender": "0x3D8908338f3396506858C9Cdd998cb4f48Dc7F77",
+      "createdAt": "2026-11-30T15:22:36.271770+00:00",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    }
+  ],
+  "latestFinal": {
+    "edition": "Storefront US and GB acceptance",
+    "editor": "0xE8107016BEBc852D5E0367aa8c7B4ECF62C58b0A",
+    "recipient": "0x3D8908338f3396506858C9Cdd998cb4f48Dc7F77",
+    "object": 284882215,
+    "version": "588.1",
+    "markets": [
+      "us",
+      "gb"
+    ],
+    "state": "RELEASED",
+    "observations": [
+      {
+        "bundle": "com.facebook.Facebook",
+        "market": "us",
+        "state": "MATCH",
+        "version": "588.1"
+      },
+      {
+        "bundle": "com.facebook.Facebook",
+        "market": "gb",
+        "state": "MATCH",
+        "version": "588.1"
+      }
+    ],
+    "checks": 2
+  },
+  "blockedExample": {
+    "ticketId": 2,
+    "latestFinal": {
+      "edition": "Stale creative build",
+      "editor": "0x124eaDbfdaF6cD436568958da1d3F160476e8e7B",
+      "recipient": "0xBd5ef202b8cD7187819C9721dB4dD79D80C39dfb",
+      "object": 284882215,
+      "version": "0.0.1",
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "state": "BLOCKED",
+      "observations": [
+        {
+          "bundle": "com.facebook.Facebook",
+          "market": "us",
+          "state": "VERSION_MISMATCH",
+          "version": "588.1"
+        },
+        {
+          "bundle": "com.facebook.Facebook",
+          "market": "gb",
+          "state": "VERSION_MISMATCH",
+          "version": "588.1"
+        }
+      ],
+      "checks": 1
+    }
+  },
+  "appleReleaseSnapshot": [
+    {
+      "bundle": "com.facebook.Facebook",
+      "market": "us",
+      "state": "MATCH",
+      "version": "588.1"
+    },
+    {
+      "bundle": "com.facebook.Facebook",
+      "market": "gb",
+      "state": "MATCH",
+      "version": "588.1"
+    }
+  ],
+  "broadcasts": 0
+}

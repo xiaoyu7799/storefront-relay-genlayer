@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-30T15:43:07.476Z",
+  "url": "https://xiaoyu7799.github.io/storefront-relay-genlayer/?ticket=4#desk",
+  "rpcTransport": "TLS-verified HTTPS relay",
+  "views": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "displayedState": "RELEASED",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displayedState": "RELEASED",
+      "horizontalOverflow": false
+    }
+  ],
+  "pageErrors": [],
+  "blockedRequests": [],
+  "broadcasts": 0,
+  "manifest": {
+    "chainId": 61999,
+    "contract": "0x237482a3c7BF822fefaF8DA37721533018704F97",
+    "ticketId": "4",
+    "state": "RELEASED",
+    "campaign": "Storefront US and GB acceptance",
+    "publisher": "0xE8107016BEBc852D5E0367aa8c7B4ECF62C58b0A",
+    "partner": "0x3D8908338f3396506858C9Cdd998cb4f48Dc7F77",
+    "appId": 284882215,
+    "version": "588.1",
+    "storefronts": [
+      {
+        "bundle": "com.facebook.Facebook",
+        "market": "us",
+        "state": "MATCH",
+        "version": "588.1",
+        "url": "https://apps.apple.com/us/app/id284882215"
+      },
+      {
+        "bundle": "com.facebook.Facebook",
+        "market": "gb",
+        "state": "MATCH",
+        "version": "588.1",
+        "url": "https://apps.apple.com/gb/app/id284882215"
+      }
+    ]
+  }
+}

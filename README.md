@@ -20,6 +20,18 @@ The catalog snapshot establishes public metadata at check time. Apple may serve 
 - [Released campaign](https://xiaoyu7799.github.io/storefront-relay-genlayer/?ticket=1#desk). The US and UK storefronts returned the target version and matching bundle. Visitors can download the final launch manifest.
 - [Blocked campaign](https://xiaoyu7799.github.io/storefront-relay-genlayer/?ticket=2#desk). Both storefronts returned a version different from the ticket. The assigned partner could not force release.
 
+## Ticket #4 release evidence
+
+[Open ticket #4 on the live release desk](https://xiaoyu7799.github.io/storefront-relay-genlayer/?ticket=4#desk) to inspect its finalized state and download `launch-4.json`.
+
+| Action | Stable Studionet transaction |
+| --- | --- |
+| Publisher opens the release ticket | [Open](https://explorer-studio.genlayer.com/tx/0x87132c1cb924c5aaef42c68659c1ecb22fbbe96adb05c3cc59a5e72f7245d331) |
+| Assigned partner checks storefronts | [Verify](https://explorer-studio.genlayer.com/tx/0xcc52dda47255914777d4fc721d4d033beda96e497d9ef6092d67036430aff529) |
+| Assigned partner rechecks and releases | [Release](https://explorer-studio.genlayer.com/tx/0x347a4263522ba2af555a45c9ad433ba2a714842612aca0e78368b69c1972c6c7) |
+
+All three receipts are `FINALIZED` with execution `SUCCESS` and consensus `MAJORITY_AGREE`. The active contract returns `RELEASED` for ticket #4 at `latest-final`. Its Apple catalog snapshot records App Store ID `284882215`, bundle `com.facebook.Facebook`, version `588.1`, and `MATCH` in both `us` and `gb`. The [ticket evidence](evidence/ticket-4-final.json) records transaction senders, votes, the final snapshot and the exact deployed-source match. The [read-only browser check](evidence/browser-ticket-4-readonly.json) captures the live page and exported manifest for the active deployment.
+
 ## Run
 
 ```sh
