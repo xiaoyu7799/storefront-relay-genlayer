@@ -1,0 +1,19 @@
+{
+  "methods": [
+    "eth_requestAccounts",
+    "eth_chainId",
+    "wallet_switchEthereumChain",
+    "wallet_addEthereumChain",
+    "wallet_switchEthereumChain",
+    "eth_accounts",
+    "eth_chainId",
+    "eth_accounts",
+    "eth_chainId",
+    "eth_accounts",
+    "eth_chainId",
+    "eth_accounts",
+    "eth_chainId",
+    "eth_sendTransaction"
+  ],
+  "scope": "Controlled provider with real read-only RPC, no external extension and no signed write."
+}

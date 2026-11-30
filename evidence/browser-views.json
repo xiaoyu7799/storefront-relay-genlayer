@@ -1,0 +1,28 @@
+[
+  {
+    "width": 1440,
+    "height": 1000,
+    "horizontalOverflow": false,
+    "javascriptErrors": [],
+    "checks": [
+      "visitor ticket #1",
+      "wallet picker",
+      "independent generated demo accounts",
+      "publisher ticket form and signature review",
+      "disconnect"
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "horizontalOverflow": false,
+    "javascriptErrors": [],
+    "checks": [
+      "visitor ticket #1",
+      "wallet picker",
+      "independent generated demo accounts",
+      "publisher ticket form and signature review",
+      "disconnect"
+    ]
+  }
+]

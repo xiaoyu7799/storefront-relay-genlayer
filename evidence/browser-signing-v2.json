@@ -1,0 +1,57 @@
+{
+  "contract": "0x5e08F18f725E4d2180D22821e49ac7d2e4097A00",
+  "chainId": 61999,
+  "wallets": "Independent in-memory demo publisher and campaign partner",
+  "browser": "Headless Chromium, 1440 × 1000 simulated desktop viewport",
+  "transactions": [
+    {
+      "label": "Open release ticket via browser Demo publisher",
+      "hash": "0x85d533d5644d3684cc27f0407233e6aeebe92e159e1abd337f2724d71d2cf8cd",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "finalizedReadback": "Ticket #4 · Pending"
+    },
+    {
+      "label": "Check catalog via browser Demo partner",
+      "hash": "0x303f6e0e7c4dd55b0fbcfd94e1f9df9e1b11648cc9b1c3970e3b860ef0c670a9",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "finalizedReadback": "Ticket #4 · Ready"
+    },
+    {
+      "label": "Release via browser Demo partner",
+      "hash": "0x2d5d57266b770263ba0f8a0cdfd9e1158ad82503ccdb54b71a287c6d6475000f",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "finalizedReadback": "Ticket #4 · Released"
+    }
+  ],
+  "latestFinal": {
+    "edition": "Partner handoff browser acceptance",
+    "editor": "0xe772bE58d56e6F67D0D64A51824a80c1c02B3Fc8",
+    "recipient": "0x1Da95dF3Ed3576803dd9f430Eb89437b910A964D",
+    "object": 284882215,
+    "version": "588.1",
+    "markets": [
+      "us",
+      "gb"
+    ],
+    "state": "RELEASED",
+    "observations": [
+      {
+        "bundle": "com.facebook.Facebook",
+        "market": "us",
+        "state": "MATCH",
+        "version": "588.1"
+      },
+      {
+        "bundle": "com.facebook.Facebook",
+        "market": "gb",
+        "state": "MATCH",
+        "version": "588.1"
+      }
+    ],
+    "checks": 2
+  },
+  "manifestExportVerified": true
+}
