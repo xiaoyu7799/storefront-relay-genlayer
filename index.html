@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2225da">
+<title>Storefront Relay — App release desk</title>
+  <script type="module" crossorigin src="./assets/index-CMwCdD5B.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/utils-F7tfhiyP.js">
+  <link rel="modulepreload" crossorigin href="./assets/withTimeout-eqieq8Hu.js">
+  <link rel="modulepreload" crossorigin href="./assets/secp256k1-CRLh2Diy.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Bpyxc3DQ.css">
+</head>
+<body>
+<header><a class="brand" href="./">Storefront<span>Relay</span></a><nav><a href="#desk">Release desk</a><button id="wallet-open">Connect Wallet</button></nav></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div class="copy"><p class="kicker">Storefront release control</p><h1 id="hero-title">One version.<br><em>Every market.</em></h1><p>Coordinate iOS releases with your campaign partner. GenLayer checks the exact app version in every selected Apple storefront before the partner can release the campaign.</p><a class="button" href="#desk">Open release desk</a></div>
+<figure class="route-sheet"><div class="route-title"><span>iOS release ticket</span><strong>Storefront checks</strong></div><ol class="route"><li><span>01</span><strong>Declare the build</strong><small>Publisher sets an app ID, exact version and markets</small></li><li><span>02</span><strong>Compare storefronts</strong><small>Validators query each selected Apple market</small></li><li><span>03</span><strong>Release the campaign</strong><small>Partner rechecks availability and publishes the manifest</small></li></ol></figure>
+</section>
+<section id="desk" class="desk">
+<div class="desk-head"><div><p class="kicker">Stable Studionet · 61999</p><h2>Release desk</h2></div><button id="commission-open">Open a release ticket</button></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div class="work">
+<aside><div class="queue-head"><h3>Release queue</h3><button id="refresh">Refresh</button></div><form id="find"><label for="ticket-id">Ticket ID</label><div class="input-row"><input id="ticket-id" type="number" min="1" required><button>Find</button></div></form><div id="queue"></div></aside>
+<article id="proof" aria-label="Selected release ticket"></article>
+</div>
+</section>
+</main>
+<footer><span>Storefront Relay</span><a href="https://performance-partners.apple.com/search-api">Apple catalog API</a><a id="contract-link" hidden>Contract</a></footer>
+<dialog id="wallet"><div class="dialog-head"><h2>Wallet</h2><button data-close="wallet" aria-label="Close wallet">×</button></div><p id="identity"></p><div id="providers" class="wallet-options"></div><button id="switch" hidden>Switch to Stable Studionet</button><h3>Demo / Test Wallet</h3><p>Test accounts are generated in this tab. Reloading or resetting discards their signing keys.</p><div class="wallet-options"><button data-demo="Publisher">Demo publisher</button><button data-demo="Partner">Demo partner</button><button data-demo="Observer">Demo observer</button><button id="reset">Reset demo wallets</button><button id="fund" hidden>Get test GEN</button><button id="disconnect">Disconnect</button></div><p id="wallet-note" role="status"></p></dialog>
+<dialog id="commission"><div class="dialog-head"><h2>Open a release ticket</h2><button data-close="commission" aria-label="Close commission">×</button></div><form id="commission-form"><label>Campaign name<input name="edition" required maxlength="80"></label><label>App Store app ID<input name="object" type="number" min="1" max="999999999999" required></label><label>Campaign partner wallet<input name="recipient" required pattern="0x[0-9a-fA-F]{40}"></label><label>Exact App Store version<input name="version" maxlength="32" pattern="[0-9]+(\.[0-9]+)*" required></label><fieldset><legend>Choose two or three storefronts</legend><div id="markets" class="markets"></div></fieldset><button type="button" id="fill-demo" hidden>Use demo partner address</button><button>Review transaction</button></form></dialog>
+<dialog id="sign"><div class="dialog-head"><h2>Review transaction</h2><button data-close="sign" aria-label="Cancel signing">×</button></div><p id="sign-details"></p><button id="sign-confirm">Sign transaction</button></dialog>
+</body>
+</html>
