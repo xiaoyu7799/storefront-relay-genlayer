@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-11-30T15:58:07.225Z",
+  "site": "http://127.0.0.1:4184/",
+  "contract": "0x237482a3c7BF822fefaF8DA37721533018704F97",
+  "chainId": 61999,
+  "defaultTicket": "4",
+  "releaseHash": "0x347a4263522ba2af555a45c9ad433ba2a714842612aca0e78368b69c1972c6c7",
+  "retainedTickets": {
+    "1": "RELEASED",
+    "2": "BLOCKED"
+  },
+  "views": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    }
+  ],
+  "manifestExport": "launch-4.json",
+  "rpcTransport": "TLS-verified HTTPS relay",
+  "broadcasts": 0,
+  "pageErrors": [],
+  "blockedRequests": []
+}

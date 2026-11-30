@@ -22,7 +22,7 @@ The catalog snapshot establishes public metadata at check time. Apple may serve 
 
 ## Ticket #4 release evidence
 
-[Open ticket #4 on the live release desk](https://xiaoyu7799.github.io/storefront-relay-genlayer/?ticket=4#desk) to inspect its finalized state and download `launch-4.json`.
+[Open ticket #4 on the live release desk](https://xiaoyu7799.github.io/storefront-relay-genlayer/?ticket=4#desk) to inspect its finalized state, open the release transaction, and download `launch-4.json`. Ticket #4 opens by default. The example links also expose tickets #1 and #2.
 
 | Action | Stable Studionet transaction |
 | --- | --- |
@@ -31,6 +31,10 @@ The catalog snapshot establishes public metadata at check time. Apple may serve 
 | Assigned partner rechecks and releases | [Release](https://explorer-studio.genlayer.com/tx/0x347a4263522ba2af555a45c9ad433ba2a714842612aca0e78368b69c1972c6c7) |
 
 All three receipts are `FINALIZED` with execution `SUCCESS` and consensus `MAJORITY_AGREE`. The active contract returns `RELEASED` for ticket #4 at `latest-final`. Its Apple catalog snapshot records App Store ID `284882215`, bundle `com.facebook.Facebook`, version `588.1`, and `MATCH` in both `us` and `gb`. The [ticket evidence](evidence/ticket-4-final.json) records transaction senders, votes, the final snapshot and the exact deployed-source match. The [read-only browser check](evidence/browser-ticket-4-readonly.json) captures the live page and exported manifest for the active deployment.
+
+## Apple storefront comparison
+
+The recorded Apple Lookup responses are public catalog observations. Hulu (ID `376510438`) returned one matching result in the US and zero in GB. BBC iPlayer (ID `416580485`) returned zero in the US and one matching result in GB. All four lookups returned HTTP 200. The [request index](evidence/apple-storefronts/index.json) records the URLs, collection timestamps and SHA-256 digests. Raw bodies are available for [Hulu US](evidence/apple-storefronts/hulu-us.json), [Hulu GB](evidence/apple-storefronts/hulu-gb.json), [BBC iPlayer US](evidence/apple-storefronts/bbc-iplayer-us.json) and [BBC iPlayer GB](evidence/apple-storefronts/bbc-iplayer-gb.json). These direct API comparisons are separate from Ticket #4's validator-verified Facebook snapshot.
 
 ## Run
 
@@ -64,6 +68,8 @@ python -m unittest discover -s tests
 ```
 
 - [Deployed contract configuration](public/deployment.json)
+- [Active deployment receipt and deployed-source SHA-256](evidence/active-deployment.json)
+- [Ticket navigation and release-link browser acceptance](evidence/browser-release-navigation.json)
 - [Studionet execution evidence](evidence/studionet.json)
 - [Official GenVM lint](evidence/genvm-lint.txt)
 - [Exact deployed-source match](evidence/source-match.json)

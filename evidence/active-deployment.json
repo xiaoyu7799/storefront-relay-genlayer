@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-30T15:56:59.570Z",
+  "rpc": "https://studio.genlayer.com/api",
+  "chainId": 61999,
+  "address": "0x237482a3c7BF822fefaF8DA37721533018704F97",
+  "hash": "0x742d4a0e2a7a8b8d734578a4d3eaa05c80a9e48cd8d15d75fa450cb43ee5c2fe",
+  "deployer": "0x124eaDbfdaF6cD436568958da1d3F160476e8e7B",
+  "status": "FINALIZED",
+  "execution": "SUCCESS",
+  "consensus": "MAJORITY_AGREE",
+  "sourceFile": "contracts/storefront_relay.py",
+  "sourceSha256": "36b2e76745e0032b59f926c1dc1e7987c2d09f7868529064316e85404d6ff986",
+  "sourceBytesMatch": true
+}

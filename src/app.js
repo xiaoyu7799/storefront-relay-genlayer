@@ -270,10 +270,12 @@ function renderRecord() {
   if (!partner && data.state !== 'RELEASED') actions.append(node('p', 'The assigned campaign partner can check and release this ticket.'));
   panel.replaceChildren(node('span', 'Ticket #' + data.id + ' · ' + (labels[data.state] ?? data.state), 'pill'),
     node('h3', data.edition, 'record-title'), steps, node('p', explanations[data.state]), facts, locations, actions);
-  const hash = transaction?.ticket === data.id ? transaction.hash : publicReceipts[data.id];
+  const publishedHash = publicReceipts[data.id];
+  const hash = data.state === 'RELEASED' && publishedHash
+    ? publishedHash : transaction?.ticket === data.id ? transaction.hash : publishedHash;
   if (hash) {
     const receipt = node('p');
-    receipt.append(link('Ticket transaction', explorer + '/tx/' + hash));
+    receipt.append(link(data.state === 'RELEASED' && hash === publishedHash ? 'Release transaction' : 'Ticket transaction', explorer + '/tx/' + hash));
     panel.append(receipt);
   }
 }

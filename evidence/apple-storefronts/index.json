@@ -1,0 +1,52 @@
+{
+  "queries": [
+    {
+      "app": "hulu",
+      "appId": 376510438,
+      "country": "us",
+      "url": "https://itunes.apple.com/lookup?id=376510438&country=us",
+      "httpStatus": 200,
+      "receivedAt": "2026-11-30T15:56:47.501572+00:00",
+      "resultCount": 1,
+      "version": "9.40.0",
+      "rawResponse": "hulu-us.json",
+      "sha256": "c0cab2a0ea6dff0aa4abc778096559c544a8fc4b8011fb5d38289ee3a0a7f91f"
+    },
+    {
+      "app": "hulu",
+      "appId": 376510438,
+      "country": "gb",
+      "url": "https://itunes.apple.com/lookup?id=376510438&country=gb",
+      "httpStatus": 200,
+      "receivedAt": "2026-11-30T15:56:47.402190+00:00",
+      "resultCount": 0,
+      "version": null,
+      "rawResponse": "hulu-gb.json",
+      "sha256": "7f5ce663b726607eae2fde2a6dc438052ac0d1681e636de7cc3377c0bb77e047"
+    },
+    {
+      "app": "bbc-iplayer",
+      "appId": 416580485,
+      "country": "us",
+      "url": "https://itunes.apple.com/lookup?id=416580485&country=us",
+      "httpStatus": 200,
+      "receivedAt": "2026-11-30T15:56:47.507343+00:00",
+      "resultCount": 0,
+      "version": null,
+      "rawResponse": "bbc-iplayer-us.json",
+      "sha256": "7f5ce663b726607eae2fde2a6dc438052ac0d1681e636de7cc3377c0bb77e047"
+    },
+    {
+      "app": "bbc-iplayer",
+      "appId": 416580485,
+      "country": "gb",
+      "url": "https://itunes.apple.com/lookup?id=416580485&country=gb",
+      "httpStatus": 200,
+      "receivedAt": "2026-11-30T15:56:47.618449+00:00",
+      "resultCount": 1,
+      "version": "5.78.0",
+      "rawResponse": "bbc-iplayer-gb.json",
+      "sha256": "6559d3ec5e4e761fca4d514e614f4aaf9a8a342e1dbd287fddcdbaefd35e0628"
+    }
+  ]
+}
